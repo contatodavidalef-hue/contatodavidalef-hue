@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="137" height="48" viewBox="0 0 137 48" role="img" aria-label="Projetos">
+<title>Projetos</title>
+<defs>
+  <linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#34D399"/><stop offset="1" stop-color="#38BDF8"/></linearGradient>
+  <pattern id="grade" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#16203A" stroke-width="1"/></pattern>
+  <radialGradient id="brilho" cx="0.85" cy="0.2" r="0.6"><stop offset="0" stop-color="#34D399" stop-opacity="0.18"/><stop offset="1" stop-color="#34D399" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x="0.5" y="0.5" width="136" height="47" rx="12" fill="#101829" stroke="#1E2A44"/>
+<g transform="translate(26 24)"><path d="M-5 -6-11 0-5 6M5 -6 11 0 5 6" fill="none" stroke="#34D399" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="48" y="29.5" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#E8EEF9">Projetos</text>
+</svg>
