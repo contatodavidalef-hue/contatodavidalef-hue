@@ -42,8 +42,10 @@
   <source media="(max-width: 600px)" srcset="assets/sobre-mobile-dark.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/sobre-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/sobre-light.svg">
-  <img alt="Sou desenvolvedor full-stack e gosto de construir software que resolve problemas reais do dia a dia de uma empresa: do formulário na tela até o banco de dados, passando pelos relatórios que ajudam a decidir. Trabalho com React e TypeScript no front, Node.js no back e Python para dados e automação. Meu foco é entregar coisas simples de usar, bem organizadas e fáceis de manter." src="assets/sobre-dark.svg" width="100%">
+  <img alt="Nome: David Alef · Cargo: Full-Stack Developer · Foco: Dados, BI &amp; Automação de Processos · Front: React · TypeScript · JavaScript · Tailwind · Back: Node.js · Express · REST APIs · PostgreSQL · Dados: Python · Pandas · SQL · Power BI · Excel · Agora: Construindo sistemas web full-stack · Status: Aberto a projetos, freelas e vagas" src="assets/sobre-dark.svg" width="100%">
 </picture>
+
+Desenvolvedor full-stack com foco em **dados, BI e automação de processos**. Construo aplicações completas com **React, TypeScript e Node.js** e uso **Python** para tratar dados e automatizar tarefas, transformando planilhas e processos manuais em sistemas e dashboards que ajudam a decidir.
 
 <br>
 
@@ -82,7 +84,7 @@
   <source media="(max-width: 600px)" srcset="assets/stack-mobile-dark.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg">
-  <img alt="Front-end: React, TypeScript, JavaScript, HTML, CSS, Tailwind — Back-end: Node.js, Express, REST APIs, SQL, PostgreSQL — Dados &amp; Automação: Python, Pandas, Power BI, Excel, Scripts — Ferramentas: Git, GitHub, VS Code, Linux, Docker" src="assets/stack-dark.svg" width="100%">
+  <img alt="Linguagens: TypeScript, JavaScript, Python, SQL, HTML — Frameworks: React, Node.js, Express, Tailwind, Pandas, CSS — Dados · Infra · Ferramentas: PostgreSQL, Power BI, Excel, Git, GitHub, Docker, Linux, VS Code" src="assets/stack-dark.svg" width="100%">
 </picture>
 
 <br>
