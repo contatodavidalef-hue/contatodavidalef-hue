@@ -29,10 +29,12 @@ jobs:
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
 
+      # Usa o segredo GH_PRIVADO (token só de leitura) quando existir, para incluir
+      # as linguagens e contribuições dos repositórios privados. Sem ele, só os públicos.
       - name: Gráfico 3D
         uses: yoshi389111/github-profile-3d-contrib@v0.9.3
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GH_PRIVADO || secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
 
       - name: Juntar arquivos
